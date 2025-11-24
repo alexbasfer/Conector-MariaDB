@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Índice</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 min-h-screen flex items-center py-10">
+<div class="max-w-6xl mx-auto w-full">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+        <nav class="col-span-1 bg-white p-6 rounded-lg shadow-lg">
+            <ul class="space-y-3 text-sm font-medium">
+                <li><a th:href="@{/}" class="block px-3 py-2 rounded hover:bg-indigo-500 hover:text-white transition-colors font-semibold bg-indigo-100 text-indigo-700">Inicio</a></li>
+                <li><a th:href="@{/actores}" class="block px-3 py-2 rounded hover:bg-indigo-500 hover:text-white transition-colors">Actores</a></li>
+                <li><a th:href="@{/directores}" class="block px-3 py-2 rounded hover:bg-indigo-500 hover:text-white transition-colors">Directores</a></li>
+                <li><a th:href="@{/guionistas}" class="block px-3 py-2 rounded hover:bg-indigo-500 hover:text-white transition-colors">Guionistas</a></li>
+                <li><a th:href="@{/peliculas}" class="block px-3 py-2 rounded hover:bg-indigo-500 hover:text-white transition-colors">Películas</a></li>
+                <li><a th:href="@{/personajes}" class="block px-3 py-2 rounded hover:bg-indigo-500 hover:text-white transition-colors">Personajes</a></li>
+                <li><a th:href="@{/grupos}" class="block px-3 py-2 rounded hover:bg-indigo-500 hover:text-white transition-colors">Grupos</a></li>
+                <li><a th:href="@{/plataformas}" class="block px-3 py-2 rounded hover:bg-indigo-500 hover:text-white transition-colors">Plataformas</a></li>
+                <li><a th:href="@{/usuarios}" class="block px-3 py-2 rounded hover:bg-indigo-500 hover:text-white transition-colors">Usuarios</a></li>
+                <li><a th:href="@{/precios}" class="block px-3 py-2 rounded hover:bg-indigo-500 hover:text-white transition-colors">Precios</a></li>
+                <li><a th:href="@{/comentarios}" class="block px-3 py-2 rounded hover:bg-indigo-500 hover:text-white transition-colors">Comentarios</a></li>
+                <li><a th:href="@{/valoraciones}" class="block px-3 py-2 rounded hover:bg-indigo-500 hover:text-white transition-colors">Valoraciones</a></li>
+            </ul>
+        </nav>
+
+        <main class="col-span-3 bg-white p-6 rounded-lg shadow-lg max-h-[65vh] overflow-y-auto">
+            <div class="py-10">
+                <h1 class="text-5xl font-extrabold text-gray-800 mb-2 text-center">Índice</h1>
+                <p class="text-gray-500 text-center mb-6">Selecciona una tabla en el menú lateral para ver sus registros.</p>
+            </div>
+
+            <div class="flex items-center justify-center py-10">
+                <h1 class="text-4xl font-extrabold text-gray-800 mb-2 text-center">Dashboards:</h1>
+            </div>
+
+            <div class="flex justify-center gap-4 mt-6">
+                <a href="/promedioValoraciones" class="px-6 py-3 bg-indigo-500 text-white font-semibold rounded-lg shadow hover:bg-indigo-600 transition-colors">
+                    Promedio Valoraciones
+                </a>
+                <a href="/peliculasPorDirector" class="px-6 py-3 bg-green-500 text-white font-semibold rounded-lg shadow hover:bg-green-600 transition-colors">
+                    Películas por Director
+                </a>
+            </div>
+
+        </main>
+
+    </div>
+
+    <footer class="mt-10 text-center text-gray-400 text-sm">
+        Proyecto para práctica - FilmAffinity
+    </footer>
+</div>
+</body>
+</html>
